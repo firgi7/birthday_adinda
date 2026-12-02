@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ucapan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <audio id="bg-music" src="musik.mp3" loop></audio>
+
+    <div id="password-screen" class="overlay">
+        <h2>Masukkan Password</h2>
+        <input type="password" id="password-input" placeholder="Password">
+        <button id="password-btn">Masuk</button>
+    </div>
+
+    <div id="loading-screen" class="overlay" style="display: none;">
+        <div class="loader"></div>
+        <p>Loading System...</p>
+    </div>
+
+    <canvas id="matrix" style="display: none;"></canvas>
+    <div id="text-container" style="display: none;">3</div>
+    
+    <button id="memories-btn" style="display: none;">Memories</button>
+
+    <div id="memories-modal" class="overlay" style="display: none;">
+        <button id="close-btn">Tutup</button>
+        <div class="gallery">
+           <img src="1.jpeg" alt="Memori 1">
+            <img src="2.jpeg" alt="Memori 2">
+            <img src="3.jpeg" alt="Memori 3">
+            <img src="4.jpeg" alt="Memori 4">
+            <img src="5.jpeg" alt="Memori 5">
+            <img src="6.jpeg" alt="Memori 6">
+            <img src="7.jpeg" alt="Memori 7">
+            <img src="8.jpeg" alt="Memori 8"> 
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
